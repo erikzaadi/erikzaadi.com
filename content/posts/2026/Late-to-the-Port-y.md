@@ -4,7 +4,6 @@ subtitle: "Co-presenting as a pull request"
 date: 2026-12-01T09:00:00+02:00
 tags: ["presentations", "slidev", "ai", "port", "open-source"]
 description: "I joined Mor Paz's PortCon 2026 talk when all we had was an idea. We built it in a shared Slidev repo with full-blown CI, and the talk kept sending features back to my presentation skill."
-draft: true
 toc: false
 image: "/images/late-to-the-port-y/fusion-recursion.jpg"
 ---
