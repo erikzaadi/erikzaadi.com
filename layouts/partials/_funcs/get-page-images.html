@@ -1,0 +1,6 @@
+{{- /* Overrides Hugo's built-in: og:image and twitter:image come from our "image" front matter. */ -}}
+{{- $imgs := slice -}}
+{{- with .Params.image -}}
+  {{- $imgs = slice (dict "RelPermalink" (relURL .) "Permalink" (absURL .)) -}}
+{{- end -}}
+{{- return $imgs -}}
