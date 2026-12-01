@@ -17,3 +17,16 @@ A self-hosted, AI-powered Dungeon Master for short, family-friendly adventures. 
 - [Source on GitHub](https://github.com/erikzaadi/dnd-fam-ftw)
 - [My Kid Didn't Want to DM, So I Built One](/2026/04/08/my-kid-didnt-want-to-dm-so-i-built-one/)
 - [The AI DM Gets an Upgrade: What Happened After the First Session](/2026/06/01/the-ai-dm-gets-an-upgrade-what-happened-after-the-first-session/)
+
+---
+
+## BlindSweeper
+
+### A minefield game played entirely by feel
+
+The board is pure black. Drag a finger across it and the vibration gets stronger as you approach a mine. Tap to mark the mines, and drag into an unmarked one and you explode. Phones without vibration can use a visual mode instead.
+
+{{< paddedimage "/images/blindsweeper/icon.png" "BlindSweeper icon" "40%" >}}
+
+- [Play it](https://blindsweeper.erikzaadi.com)
+- [Source on GitHub](https://github.com/erikzaadi/blindsweeper)

@@ -5,6 +5,16 @@ title: Slides and Public Talks
 comments: false
 ---
 
+## How we build Port with Port
+
+### PortCon 2026
+
+{{< youtube UbR5VgW8A88 >}}
+
+{{< slides how-we-build-port-with-port >}}
+
+---
+
 ## Agentic Trick or Treat: AI Horror Stories Meetup
 
 ### It passed review

@@ -39,7 +39,7 @@ files to UTF-8
 from the beginning, and override the default file encoding in the
 web.config).
 
-Suddenly the [_"utilicous"_]("http://erikzaadi.blogspot.com/2009/07/joy-of-writing-utilities.html) feeling was all over me
+Suddenly the [_"utilicous"_](/2009/07/21/joyofwritingutilities/) feeling was all over me
 again, Time for a utility!
 
 ## Thus the Convert Encoding Utility Was Born…

@@ -49,7 +49,7 @@ Creating my own project pages was a great excuse for me to learn new skills such
 
  
 
-I’m posting my public projects on the site, which BTW, you can see on the github badge on the right on this blog, which is a part of [http://erikzaadi.github.com/jQueryPlugins](http://erikzaadi.github.com/jQueryPlugins) that also includes the [Print Element Plugin](http://erikzaadi.blogspot.com/2009/07/jquery-print-element-plugin.html) I posted about before.
+I’m posting my public projects on the site, which BTW, you can see on the github badge on the right on this blog, which is a part of [http://erikzaadi.github.com/jQueryPlugins](http://erikzaadi.github.com/jQueryPlugins) that also includes the [Print Element Plugin](/2009/07/28/jqueryprintelementplugin/) I posted about before.
 
  
 
