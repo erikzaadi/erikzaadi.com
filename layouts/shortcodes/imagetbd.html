@@ -1,0 +1,34 @@
+{{- /*
+  Placeholder for a missing visual while drafting. Same idea as <ImageTBD> in the
+  presentation skill. Renders a dashed box with a ready-to-run command, and logs a
+  build warning so a leftover placeholder is easy to spot before publishing.
+
+  {{< imagetbd prompt="robots on a picket line" name="robot-strike" >}}
+  {{< imagetbd kind="gif" prompt="we need to go deeper" source="Inception" name="go-deeper" >}}
+  {{< imagetbd kind="meme" template="yodawg" top="Yo dawg" bottom="..." name="yo-dawg" >}}
+
+  Optional: dir="oh-rats" (folder under static/images, default: post file name, lowercased).
+*/ -}}
+{{- $kind := .Get "kind" | default "image" -}}
+{{- $name := .Get "name" | default "untitled" -}}
+{{- $dir := .Get "dir" | default (lower .Page.File.ContentBaseName) -}}
+{{- $prompt := .Get "prompt" -}}
+{{- $base := printf "static/images/%s/%s" $dir $name -}}
+{{- $label := "Image" -}}
+{{- $cmd := "" -}}
+{{- if eq $kind "gif" -}}
+  {{- $label = "GIF" -}}
+  {{- $cmd = printf "node .claude/skills/blog-media/scripts/gifs.mjs search %q\nnode .claude/skills/blog-media/scripts/gifs.mjs download <id> %s.gif" $prompt $base -}}
+{{- else if eq $kind "meme" -}}
+  {{- $label = "Meme" -}}
+  {{- $cmd = printf "node .claude/skills/blog-media/scripts/meme.mjs %s %s.png %q %q" (.Get "template") $base (.Get "top") (.Get "bottom") -}}
+{{- else -}}
+  {{- $cmd = printf "node .claude/skills/blog-media/scripts/image.mjs \\\n  --prompt %q \\\n  --out %s.png \\\n  --post %s" $prompt $base (printf "content/%s" .Page.File.Path) -}}
+{{- end -}}
+{{- warnf "imagetbd: %s placeholder %q left in %s" $label $name .Page.File.Path -}}
+<div style="border: 2px dashed #999; border-radius: 15px; padding: 1rem 1.2rem; margin: 1rem auto; width: 80%; font-size: 0.9rem; opacity: 0.85;">
+  <strong>{{ $label }} TBD:</strong> {{ $name }}
+  {{- with $prompt }}<br><em>{{ . }}</em>{{ end }}
+  {{- with .Get "source" }} <span>({{ . }})</span>{{ end }}
+  <pre style="margin: 0.6rem 0 0; white-space: pre-wrap; font-size: 0.8rem;">{{ $cmd }}</pre>
+</div>

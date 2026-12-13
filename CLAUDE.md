@@ -31,6 +31,7 @@ Custom shortcodes available in `layouts/shortcodes/`:
 - `{{< paddedimage "/path" "Alt Text" >}}` — image with rounded corners and shadow (optional 3rd arg: width, default 80%)
 - `{{< centerimage "/path" "Alt Text" >}}` — centered image
 - `{{< speakerdeck "id" >}}` — embeds a SpeakerDeck presentation
+- `{{< imagetbd prompt="..." name="..." >}}`: placeholder for a missing visual while drafting (same idea as `<ImageTBD>` in the presentation skill). `kind="gif"` takes `prompt` (search query) and `source`; `kind="meme"` takes `template`, `top`, `bottom`. Optional `dir` sets the folder under `static/images/` (default: post file name, lowercased). It renders a dashed box with the ready-to-run blog-media command and logs a build warning. Once the file exists, swap it for `paddedimage`.
 
 ## Draft workflow
 Run `./open_drafts.sh` to open all posts with `draft: true` in `$EDITOR` (split windows).
