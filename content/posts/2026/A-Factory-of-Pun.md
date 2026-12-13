@@ -4,7 +4,7 @@ subtitle: "Ten-acious by design"
 date: 2026-12-13T10:00:00+02:00
 tags: ["ai", "software-factory", "port", "dnd", "side-projects", "open-source"]
 description: "Software factories are my day job and my favorite talk topic. When Claude Duet came out, I built a tiny one for my kid's open source D&D app: four merged PRs on day one, plenty of puns, and a lot of me typing \"run the factory\"."
-draft: true
+draft: false
 image: "/images/a-factory-of-pun/factory-of-pun.jpg"
 toc: false
 ---
