@@ -5,6 +5,7 @@ date: 2026-12-13T10:00:00+02:00
 tags: ["ai", "software-factory", "port", "dnd", "side-projects", "open-source"]
 description: "Software factories are my day job and my favorite talk topic. When Claude Duet came out, I built a tiny one for my kid's open source D&D app: four merged PRs on day one, plenty of puns, and a lot of me typing \"run the factory\"."
 draft: true
+image: "/images/a-factory-of-pun/factory-of-pun.jpg"
 toc: false
 ---
 
@@ -14,7 +15,7 @@ At [Port](https://port.io) we're all in on software factories. When [Claude Duet
 
 ---
 
-{{< imagetbd prompt="a tiny one-person factory line in a cozy home office, conveyor belt carrying D&D dice and GitHub issue cards, a dad and a kid inspecting the output" name="factory-of-pun" >}}
+{{< paddedimage "/images/a-factory-of-pun/factory-of-pun.jpg" "A dad and a kid inspecting a tiny desktop factory line carrying D&D dice and issue cards" >}}
 
 ## Occupational Hazard
 
@@ -64,7 +65,7 @@ Then the redesigns started, all by text:
 
 That came out as a parent issue and four small ones, plus two more for the DM Prep tie-in. GitHub calls [#5](https://github.com/erikzaadi/dnd-fam-ftw/issues/5) the parent issue, but let's be honest: the kid raised it, so the parent with the issue is me. Oh, and max level needed an EXTREMELY PUNNY NAME. Out of Big Ten Energy, Legend-dairy, Ten Outta Ten and Ten-acious, the kid and I agree: Ten-acious wins hands down.
 
-{{< imagetbd kind="gif" prompt="level up" name="level-up" >}}
+{{< paddedimage "/images/a-factory-of-pun/level-up.gif" "Scott Pilgrim leveling up with a flaming sword" >}}
 
 ## First Run, First Faceplant
 
@@ -84,7 +85,7 @@ Once it ran, it actually ran. In about an hour:
 
 And every step of it was me. Approve #8, "run the factory". Approve #9, "run the factory". Wait for CI, "run the factory". I typed that phrase so many times it's now a reflex.
 
-{{< imagetbd kind="meme" template="buzz" top="Software factory" bottom="Software factories everywhere" name="factories-everywhere" >}}
+{{< paddedimage "/images/a-factory-of-pun/factories-everywhere.png" "Buzz Lightyear showing Woody: software factories everywhere" >}}
 
 ## The Merge Button Problem
 
