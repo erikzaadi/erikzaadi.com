@@ -189,7 +189,19 @@ Two small catches:
 - **The server says "present server narration faithfully".** A careful client may read that as "stick to English". One line that allows translation, with names and rolls kept as they are, fixes that.
 - **Voice is turn by turn.** Each turn arrives whole, so a live voice session pauses a beat while it translates. Close to real time, not real time.
 
-Getting there meant connecting more clients. ChatGPT needed a small sign-in fix on my side first (it signs in a bit differently from the others), and then both ChatGPT and Gemini played the game just fine. It worked great. I haven't tried a voice-only session yet. That one's for later.
+Getting there meant connecting more clients. ChatGPT needed a small sign-in fix on my side first (it signs in a bit differently from the others), and then both ChatGPT and Gemini played the game just fine. It worked great.
+
+**Update, the next morning:** I tried a voice-only session with ChatGPT as the host, hands-free, stuck in traffic. Fifteen turns, no screen. The dice stayed the server's: Putwick's critical fire bolt was a real 19. And the narration voice got really excited and into it, especially around each roll, building up to the success or the fail. It was truly EPIC.
+
+{{< paddedimage "/images/factory-reset/epic-critical.gif" "Comic Book Guy from The Simpsons" >}}
+
+I started in Hebrew, switched to English, then asked for Swedish (in Hebrew, mid-sentence), then went back to English, and the game never lost track of a single hit point. I even had it ask the DM for the enemy's weak points.
+
+{{< paddedimage "/images/factory-reset/voice-orb.gif" "Star Trek crew talking to the ship computer" >}}
+
+Why have a traffic jam when you can have a dungeon jam?
+
+{{< paddedimage "/images/factory-reset/morning-traffic.gif" "Heavy morning traffic on a highway" >}}
 
 Next up is an MCP Apps turn card: narration, dice, HP bars and action buttons drawn right inside the chat, so it feels like a game and not a transcript.
 
