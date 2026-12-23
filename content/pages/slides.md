@@ -5,6 +5,12 @@ title: Slides and Public Talks
 comments: false
 ---
 
+## DevOpsDaysTLV 2026
+
+### Grumpy Old Men of DevOps - Panel (PUN-EL)
+
+{{< slides grumpy-old-men-of-devops >}}
+
 ## How we build Port with Port
 
 ### PortCon 2026
